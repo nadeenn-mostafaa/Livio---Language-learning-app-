@@ -1,85 +1,213 @@
 Livio — Language Learning App | UI/UX Case Study
-UI/UX design case study for a fitness and nutrition app.
- Project Overview :
 
-Livio is a language-learning app concept designed to help users learn languages naturally through series, movies, songs, and real-life experiences. The goal is to make language learning more engaging, practical, and immersive.
+1. Project Name
 
-Project Goal :
+Livio — Language Learning Application
 
-To design a user-friendly learning experience that helps users discover useful phrases, understand content through subtitles, practice real-life situations, and improve their language skills.
+A UI/UX design project focused on making language learning more natural, engaging, and interactive.
 
- My Role:
+2. Project Idea
 
-Team leader -UI/UX Designer @ Group Project
+What if learning a new language felt less like studying and more like experiencing it?
 
- Tools:
+Livio is a language-learning app concept that helps users improve their language skills through movies, series, songs, podcasts, and real-life conversations.
 
-Figma
+Instead of relying on traditional memorization and repetitive lessons, Livio transforms everyday entertainment into meaningful learning experiences through interactive subtitles, phrase discovery, AI-powered conversations, pronunciation feedback, and native-speaker practice.
 
-Google Forms
+The goal is to bridge the gap between understanding a language and confidently speaking it in real-life situations.
 
- Research & UX Process Completed :
+3. Team Members
 
-User Survey: Gathered feedback about language-learning habits, preferences, and challenges.
+Our team consists of six UI/UX designers:
 
-User Interviews: Explored users' experiences, needs, motivations, and pain points.
+Nadeen Mostafa — UI/UX Designer & Team Leader
 
-Competitor Analysis: Evaluated existing language-learning platforms to identify opportunities for improvement.
+Basant Mohammed — UI/UX Designer
 
-SWOT Analysis: Analyzed strengths, weaknesses, opportunities, and threats relevant to the concept.
+Jana Emad — UI/UX Designer
 
-Empathy Map: Organized users' thoughts, feelings, behaviors, and challenges.
+Aya Abdelghafar — UI/UX Designer
 
-Affinity Map: Grouped research findings into meaningful patterns and themes.
+Omnia Mohamed — UI/UX Designer
 
-User Persona: Created a research-informed representation of the target user.
+Mohamed Ahmed — UI/UX Designer
 
-General Insights: Summarized key findings to guide design decisions.
+4. Work Plan
 
-Currently in Progress : 
+The project followed a structured UX/UI design process, from understanding users' needs to developing the final interface.
 
-Card Sorting: Organizing content and features according to users' mental models.
+Phase 1: Research & Discovery
 
-Sitemap: Defining the app's information architecture and navigation structure.
+User Surveys
 
-User Journey Map: Mapping the user's experience, actions, emotions, and pain points throughout the app.
+User Interviews
 
--Key Concept Features :
+Competitor Analysis
 
-Learn languages through series, movies, and songs.
+SWOT Analysis
 
-Explore phrases and save useful expressions.
+Empathy Mapping
 
-View dual subtitles to support comprehension.
+Affinity Mapping
 
-Receive AI-powered learning feedback.
+User Personas
 
-Practice real-life scenarios.
+General Insights
 
-Engage in conversations with native speakers.
+Phase 2: Information Architecture
 
- Project Status:
+Open Card Sorting
 
-Work in Progress
+Sitemap Development
 
-The research phase is completed, and the information architecture and user-experience planning phase is currently underway. More deliverables, wireframes, and UI screens will be added as the project develops.
+Information Architecture
 
- Project Files :
+User Journey Mapping
 
-View the current case study PDF
+User Flow Diagrams
 
-Replace the filename above with the exact name of your uploaded PDF.
+Phase 3: UI Design
 
- Next Steps :
+Visual Identity & Design System
 
-Complete the card sorting, sitemap, and user journey.
+Typography & Color Palette
 
-Develop low-fidelity wireframes.
+Wireframing
 
-Refine the user flows and navigation.
+High-Fidelity UI Design
 
-Design high-fidelity UI screens.
+Component & Screen Design
 
-Prototype and test the experience.
+Phase 4: Final Deliverables
 
-This case study documents the ongoing design process, from user research to interface design. More updates coming soon!
+58 High-Fidelity App Screens
+
+Interactive App Prototype
+
+Screen Mockups
+
+Complete UX/UI Case Study Presentation
+
+5. Roles & Responsibilities
+
+Nadeen Mostafa — Team Leader & UI/UX Designer
+
+Coordinating the team and managing project progress.
+
+Organizing tasks and distributing responsibilities.
+
+Contributing to UX research and design decisions.
+
+Working on the app's user experience and interface design.
+
+Basant Mohammed — UI/UX Designer
+
+Participating in UX research and analysis.
+
+Contributing to information architecture.
+
+Designing and refining app interfaces.
+
+Jana Emad — UI/UX Designer
+
+Participating in research and user-experience planning.
+
+Contributing to user flows and navigation.
+
+Designing app screens and interface elements.
+
+Aya Abdelghafar — UI/UX Designer
+
+Contributing to UX research and design development.
+
+Working on interface layouts and visual consistency.
+
+Supporting the overall design process.
+
+Omnia Mohamed — UI/UX Designer
+
+Participating in UX planning and interface development.
+
+Designing app screens and components.
+
+Contributing to the visual design system.
+
+Mohamed Ahmed — UI/UX Designer
+
+Participating in the design process and UX development.
+
+Contributing to screen design and interface refinement.
+
+Supporting the final project deliverables.
+
+6. KPIs (Key Performance Indicators)
+
+The following indicators can be used to evaluate the effectiveness of Livio's design and user experience:
+
+User Engagement: Measure how actively users interact with learning content and features.
+
+Learning Progress: Track improvements in vocabulary, pronunciation, and speaking confidence.
+
+Feature Adoption: Measure the usage of interactive subtitles, saved phrases, AI conversations, and native-speaker practice.
+
+Task Completion Rate: Evaluate how easily users complete important tasks within the application.
+
+User Satisfaction: Measure overall satisfaction with the learning experience.
+
+User Retention: Track how consistently users return to the app and continue learning.
+
+Note: These are proposed project success indicators, not measured performance results.
+
+7. Instructor
+
+Instructor: hazem abdallah
+
+8. Project Files
+
+The project deliverables include:
+
+Complete UX/UI Case Study Presentation 
+
+User Research & Analysis
+
+Information Architecture & User Flows
+
+Livio Design System
+
+High-Fidelity UI Screens
+
+Interactive Figma Prototype
+
+App Screen Mockups
+
+Project Presentation on behance : [ (https://www.behance.net/gallery/259367075/LIVIO-Learn-Beyond-the-Classroom) ]
+
+Figma Design & Prototype: [ https://www.figma.com/design/AQJoGxPUiFEcNPelwgLC2G/livio-final-project?node-id=853-2529&t=zcf5sCZyT5crXJsf-1 ]
+
+Tools & Technologies
+
+Figma: UI Design, Wireframing, Prototyping & Design System.
+
+Google Forms: User Surveys and Research.
+
+Project Highlights
+
+69 Survey Responses
+
+7 User Interviews
+
+12 Survey Questions
+
+12 Interview Questions
+
+High-Fidelity App Screens
+
+6 Team Members
+
+Project Status
+
+UI/UX Design Completed
+
+Livio represents a complete UI/UX case study, covering the design journey from initial user research and information architecture to high-fidelity interfaces and interactive prototyping.
+
+Designed to make language learning feel like real life, not another lesson.
